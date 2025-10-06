@@ -1,0 +1,2 @@
+# JavaAlgoPractice
+Algorithms examples.
